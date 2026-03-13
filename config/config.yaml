@@ -1,0 +1,35 @@
+# Camera settings
+camera:
+  device_id: 0  # Default camera (usually the built-in webcam)
+  width: 1280   # Frame width
+  height: 720   # Frame height
+  fps: 30       # Frames per second
+
+# Person detection settings
+detection:
+  model_path: "models/pose_detection.tflite"  # MediaPipe model path
+  min_detection_confidence: 0.5
+  min_tracking_confidence: 0.5
+  
+# Bounding box settings
+bounding_box:
+  color: [0, 255, 0]  # Green color in BGR format
+  thickness: 2        # Line thickness
+  font_scale: 1.0     # Text size
+  font_thickness: 2    # Text thickness
+
+# QR code settings
+qr_code:
+  enabled: true
+  show_data: true     # Whether to display the decoded QR data on screen
+
+# Display settings
+display:
+  show_fps: true      # Show FPS counter
+  window_name: "Person and QR Code Detector"
+  exit_key: 27        # ASCII code for ESC key
+
+# Logging settings
+logging:
+  level: "INFO"       # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  file: "app.log"     # Log file name

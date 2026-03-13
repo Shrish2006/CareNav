@@ -1,0 +1,12 @@
+# Core dependencies
+opencv-python==4.8.0.76
+mediapipe==0.10.21  # Updated to the latest stable version
+numpy==1.24.3
+python-dotenv==1.0.0
+pyzbar==0.1.9
+pyyaml==6.0.1  # Added for YAML configuration
+
+# Development dependencies
+pytest==7.3.1
+black==23.3.0
+flake8==6.0.0
